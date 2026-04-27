@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <script>
+        function mostrarMensaje(){
+            document.getElementById('mensaje').innerHTML='Diste un Click en el boton';
+        }
+         function cambiarEncabezado(){
+            document.getElementById('encabezado').innerHTML='cambiaste el encabezato';
+        }
+         function cambiarTitulo(){
+            document.getElementById('titulo1').innerHTML='Cambiamos el primer titulo de esta pagina';
+        }
+        
+    </script>
+</head>
+<body>
+    <header>
+        <h1 id="encabezado">
+            JavaScript:Ejemplo 2
+        </h1>
+    </header>
+    <nav>
+
+    </nav>
+    <main>
+        <h2 id="titulo1">JavaScript dentro del documento: etiqueta script</h2>
+        <button type="button" onclick="mostrarMensaje(); cambiarEncabezado() ; cambiarTitulo()">
+            Click Aqui
+        </button>
+    </main>
+    <p id="mensaje">
+
+    </p>
+    
+</body>
+</html>
